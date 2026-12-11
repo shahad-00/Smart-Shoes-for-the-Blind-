@@ -1,19 +1,29 @@
-# Smart Shoes for the Blind
+![Smart Shoes for the Blind](assets/banner.svg)
 
-## Overview
+![Arduino Uno](https://img.shields.io/badge/Arduino_Uno-2f7a4f?style=for-the-badge&logo=arduino&logoColor=white) ![C/C++](https://img.shields.io/badge/C/C++-2f7a4f?style=for-the-badge&logo=cplusplus&logoColor=white) ![HC-SR04](https://img.shields.io/badge/HC--SR04-2f7a4f?style=for-the-badge) ![Assistive Tech](https://img.shields.io/badge/Assistive_Tech-2f7a4f?style=for-the-badge)
+
+**Contents:** [Overview](#overview) · [Objectives](#objectives) · [Hardware Components](#hardware-components) · [Software and Tools](#software-and-tools) · [How It Works](#how-it-works) · [Arduino Code](#arduino-code) · [Prototype Demonstration](#prototype-demonstration) · [Conclusion](#conclusion) · [Reference](#reference)
+
+<a name="overview"></a>
+
+![Overview](assets/header-overview.svg)
 
 An Arduino-based smart shoe prototype designed to detect nearby obstacles and provide audible alerts for blind and visually impaired users.
 
 An ultrasonic sensor measures the distance to nearby objects, while a buzzer warns the user when an obstacle is within the detection range.
 
-## Objectives
+<a name="objectives"></a>
+
+![Objectives](assets/header-objectives.svg)
 
 - Build a wearable obstacle-detection prototype.
 - Measure the distance to nearby objects using an ultrasonic sensor.
 - Provide audible warnings that become more frequent as obstacles get closer.
 - Explore embedded systems in assistive technology.
 
-## Hardware Components
+<a name="hardware-components"></a>
+
+![Hardware Components](assets/header-hardware-components.svg)
 
 ### Arduino Uno
 
@@ -50,13 +60,17 @@ A power switch was included but did not function in the assembled prototype. The
 <img width="595" height="331" alt="Screenshot 2026-10-20 183753" src="https://github.com/user-attachments/assets/8e02173d-46b0-439f-bdb1-36e2aa915544" />
 
 
-## Software and Tools
+<a name="software-and-tools"></a>
+
+![Software and Tools](assets/header-software-and-tools.svg)
 
 - Arduino IDE
 - Arduino programming language (C/C++)
 - Serial Monitor
 
-## How It Works
+<a name="how-it-works"></a>
+
+![How It Works](assets/header-how-it-works.svg)
 
 1. The Arduino sends a trigger pulse to the ultrasonic sensor.
 2. The sensor returns an echo signal.
@@ -65,9 +79,11 @@ A power switch was included but did not function in the assembled prototype. The
 5. The pause between alerts becomes shorter as the obstacle gets closer.
 6. Distance readings are displayed in the Serial Monitor.
 
-## Arduino Code
+<a name="arduino-code"></a>
 
-The following sketch reads one ultrasonic sensor and controls two alert outputs. It is the available project sketch; it has not been confirmed as the exact version used in the prototype demonstration.
+![Arduino Code](assets/header-arduino-code.svg)
+
+The full sketch is also saved as [`src/smart_shoes.ino`](src/smart_shoes.ino). The following sketch reads one ultrasonic sensor and controls two alert outputs. It is the available project sketch; it has not been confirmed as the exact version used in the prototype demonstration.
 
 ### Pin Assignments
 
@@ -140,17 +156,25 @@ long microsecondsToCentimeters(long microseconds) {
 - map adjusts the pause between alerts according to distance.
 - The Serial Monitor displays distance readings at 9600 baud.
 
-## Prototype Demonstration
+<a name="prototype-demonstration"></a>
+
+![Prototype Demonstration](assets/header-prototype-demonstration.svg)
 
 
 https://github.com/user-attachments/assets/636531bc-b5ef-40e0-af2a-e8acaee52924
 
 
 
-## Conclusion
+<a name="conclusion"></a>
+
+![Conclusion](assets/header-conclusion.svg)
 
 The goal of this project was to build a smart shoe prototype that combines distance sensing and audible alerts, demonstrating a practical application of Arduino in assistive technology.
 
-## Reference
+<a name="reference"></a>
+
+![Reference](assets/header-reference.svg)
 
 [Smart Shoes Tutorial](https://youtu.be/qIQvXeuyjlo?si=hLHQ3iM1qagm8LYr)
+
+![footer](assets/footer.svg)
